@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "unstablebots",
+  "version": "${version}",
+  "name": "Unstable Bots",
+  "description": "Unstable SMP style team bots (Null, LAW, Clowpierce) spawned through Carpet's fake players, controlled from a keybind menu.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.unstablebots.UnstableBots"],
+    "client": ["com.unstablebots.UnstableBotsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "carpet": "*"
+  }
+}
